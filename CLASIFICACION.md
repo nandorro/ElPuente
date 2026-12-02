@@ -2,4 +2,4 @@
 
 | # | Jugador | Mejor puntuación | Mejor nivel | Jugadas | Terminadas | Victorias | Puntos totales |
 |---|---|---|---|---|---|---|---|
-| 1 | [Nando](jugadores/nando.md) | 57950 | 10 | 7 | 3 | 3 | 167430 |
+| 1 | [Nando](jugadores/nando.md) | 60190 | 10 | 8 | 4 | 4 | 227620 |
