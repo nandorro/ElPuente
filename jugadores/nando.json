@@ -2,6 +2,26 @@
   "nombre": "Nando",
   "partidas": [
     {
+      "fecha": "2026-12-02 21:50",
+      "minutos": 0,
+      "desde": 1,
+      "nivel": 1,
+      "puntos": 0,
+      "estado": "En curso",
+      "retomada": false,
+      "dificultad": "Pesadilla",
+      "detalle": {
+        "golpes": 0,
+        "recibidos": 0,
+        "asaltosGanados": 0,
+        "asaltosPerdidos": 0,
+        "alAgua": 0,
+        "caidas": 0,
+        "espinacas": 0,
+        "colosos": 0
+      }
+    },
+    {
       "fecha": "2026-12-02 21:34",
       "minutos": 16,
       "desde": 1,
@@ -158,11 +178,33 @@
       }
     }
   ],
-  "jugadas": 8,
-  "ultimoNivel": 0,
+  "jugadas": 9,
+  "ultimoNivel": 1,
   "puntosTotales": 227620,
   "mejorPuntos": 60190,
   "mejorNivel": 10,
   "terminadas": 4,
-  "victorias": 4
+  "victorias": 4,
+  "estadoJuego": {
+    "nivel": 1,
+    "vidas": 3,
+    "puntos": 0,
+    "dif": 2,
+    "latas": 0,
+    "coloso": 0,
+    "espRoja": false,
+    "tormenta": false,
+    "clima": {
+      "hora": 23.002174377441406,
+      "tiempo": 2,
+      "visible": 2,
+      "inten": 0.03909861668944359,
+      "cambioT": 34.623756408691406,
+      "proximo": 2,
+      "nubes": 1,
+      "tipoNubes": 2,
+      "cubierto": 0.517892062664032,
+      "tapadoSuave": 0.7669802904129028
+    }
+  }
 }
