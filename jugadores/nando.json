@@ -2,6 +2,26 @@
   "nombre": "Nando",
   "partidas": [
     {
+      "fecha": "2026-12-02 21:34",
+      "minutos": 16,
+      "desde": 1,
+      "nivel": 10,
+      "puntos": 60190,
+      "estado": "Victoria",
+      "retomada": false,
+      "dificultad": "Normal",
+      "detalle": {
+        "golpes": 748,
+        "recibidos": 615,
+        "asaltosGanados": 29,
+        "asaltosPerdidos": 21,
+        "alAgua": 10,
+        "caidas": 0,
+        "espinacas": 7,
+        "colosos": 2
+      }
+    },
+    {
       "fecha": "2026-11-23 19:59",
       "minutos": 12,
       "desde": 1,
@@ -138,11 +158,11 @@
       }
     }
   ],
-  "jugadas": 7,
+  "jugadas": 8,
   "ultimoNivel": 0,
-  "puntosTotales": 167430,
-  "mejorPuntos": 57950,
+  "puntosTotales": 227620,
+  "mejorPuntos": 60190,
   "mejorNivel": 10,
-  "terminadas": 3,
-  "victorias": 3
+  "terminadas": 4,
+  "victorias": 4
 }
