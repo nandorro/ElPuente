@@ -2,12 +2,12 @@
   "jugadores": {
     "nando": {
       "nombre": "Nando",
-      "mejorPuntos": 57950,
+      "mejorPuntos": 60190,
       "mejorNivel": 10,
-      "jugadas": 7,
-      "terminadas": 3,
-      "victorias": 3,
-      "puntosTotales": 167430
+      "jugadas": 8,
+      "terminadas": 4,
+      "victorias": 4,
+      "puntosTotales": 227620
     }
   }
 }
