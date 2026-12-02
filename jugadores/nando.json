@@ -3,7 +3,7 @@
   "partidas": [
     {
       "fecha": "2026-12-02 21:50",
-      "minutos": 0,
+      "minutos": 6,
       "desde": 1,
       "nivel": 1,
       "puntos": 0,
@@ -11,8 +11,8 @@
       "retomada": false,
       "dificultad": "Pesadilla",
       "detalle": {
-        "golpes": 0,
-        "recibidos": 0,
+        "golpes": 1,
+        "recibidos": 2,
         "asaltosGanados": 0,
         "asaltosPerdidos": 0,
         "alAgua": 0,
@@ -195,16 +195,16 @@
     "espRoja": false,
     "tormenta": false,
     "clima": {
-      "hora": 23.002174377441406,
+      "hora": 23.429244995117188,
       "tiempo": 2,
       "visible": 2,
-      "inten": 0.03909861668944359,
-      "cambioT": 34.623756408691406,
+      "inten": 0.46617552638053894,
+      "cambioT": 30.352994918823242,
       "proximo": 2,
       "nubes": 1,
       "tipoNubes": 2,
-      "cubierto": 0.517892062664032,
-      "tapadoSuave": 0.7669802904129028
+      "cubierto": 0.6291241645812988,
+      "tapadoSuave": 0.9019944071769714
     }
   }
 }
