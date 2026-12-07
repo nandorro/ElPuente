@@ -2,6 +2,26 @@
   "nombre": "David",
   "partidas": [
     {
+      "fecha": "2026-12-07 15:56",
+      "minutos": 1,
+      "desde": 1,
+      "nivel": 1,
+      "puntos": 430,
+      "estado": "En curso",
+      "retomada": false,
+      "dificultad": "Normal",
+      "detalle": {
+        "golpes": 46,
+        "recibidos": 41,
+        "asaltosGanados": 0,
+        "asaltosPerdidos": 3,
+        "alAgua": 0,
+        "caidas": 0,
+        "espinacas": 0,
+        "colosos": 0
+      }
+    },
+    {
       "fecha": "2026-12-07 15:50",
       "minutos": 5,
       "desde": 1,
@@ -22,28 +42,28 @@
       }
     }
   ],
-  "jugadas": 1,
-  "ultimoNivel": 4,
+  "jugadas": 2,
+  "ultimoNivel": 1,
   "estadoJuego": {
-    "nivel": 4,
+    "nivel": 1,
     "vidas": 3,
-    "puntos": 14450,
+    "puntos": 430,
     "dif": 0,
     "latas": 0,
-    "coloso": 131.70016479492188,
+    "coloso": 0,
     "espRoja": false,
     "tormenta": false,
     "clima": {
-      "hora": 4.191422939300537,
+      "hora": 14.258639335632324,
       "tiempo": 0,
-      "visible": 1,
-      "inten": 0.5850131511688232,
-      "cambioT": 30.6596736907959,
-      "proximo": 1,
-      "nubes": 0.7035813927650452,
-      "tipoNubes": 1,
-      "cubierto": 0.2850373387336731,
-      "tapadoSuave": 0.028537096455693245
+      "visible": 0,
+      "inten": 0,
+      "cambioT": 2.421372175216675,
+      "proximo": 2,
+      "nubes": 0.9859542846679688,
+      "tipoNubes": 2,
+      "cubierto": 0.6414850950241089,
+      "tapadoSuave": 0.9169424176216125
     }
   }
 }
