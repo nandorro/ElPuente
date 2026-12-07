@@ -1,0 +1,49 @@
+{
+  "nombre": "David",
+  "partidas": [
+    {
+      "fecha": "2026-12-07 15:50",
+      "minutos": 5,
+      "desde": 1,
+      "nivel": 4,
+      "puntos": 14450,
+      "estado": "En curso",
+      "retomada": false,
+      "dificultad": "Normal",
+      "detalle": {
+        "golpes": 236,
+        "recibidos": 192,
+        "asaltosGanados": 9,
+        "asaltosPerdidos": 7,
+        "alAgua": 3,
+        "caidas": 0,
+        "espinacas": 3,
+        "colosos": 1
+      }
+    }
+  ],
+  "jugadas": 1,
+  "ultimoNivel": 4,
+  "estadoJuego": {
+    "nivel": 4,
+    "vidas": 3,
+    "puntos": 14450,
+    "dif": 0,
+    "latas": 0,
+    "coloso": 131.70016479492188,
+    "espRoja": false,
+    "tormenta": false,
+    "clima": {
+      "hora": 4.191422939300537,
+      "tiempo": 0,
+      "visible": 1,
+      "inten": 0.5850131511688232,
+      "cambioT": 30.6596736907959,
+      "proximo": 1,
+      "nubes": 0.7035813927650452,
+      "tipoNubes": 1,
+      "cubierto": 0.2850373387336731,
+      "tapadoSuave": 0.028537096455693245
+    }
+  }
+}
