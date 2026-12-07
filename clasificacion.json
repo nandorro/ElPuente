@@ -8,6 +8,15 @@
       "terminadas": 4,
       "victorias": 4,
       "puntosTotales": 227620
+    },
+    "david": {
+      "nombre": "David",
+      "mejorPuntos": 0,
+      "mejorNivel": 0,
+      "jugadas": 1,
+      "terminadas": 0,
+      "victorias": 0,
+      "puntosTotales": 0
     }
   }
 }
