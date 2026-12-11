@@ -3,16 +3,16 @@
   "partidas": [
     {
       "fecha": "2026-12-11 15:34",
-      "minutos": 8,
+      "minutos": 37,
       "desde": 1,
       "nivel": 2,
-      "puntos": 10190,
+      "puntos": 10140,
       "estado": "En curso",
       "retomada": true,
       "dificultad": "Normal",
       "detalle": {
-        "golpes": 278,
-        "recibidos": 233,
+        "golpes": 281,
+        "recibidos": 241,
         "asaltosGanados": 9,
         "asaltosPerdidos": 9,
         "alAgua": 1,
@@ -228,23 +228,23 @@
   "estadoJuego": {
     "nivel": 2,
     "vidas": 3,
-    "puntos": 10190,
+    "puntos": 10140,
     "dif": 0,
     "latas": 2,
     "coloso": 0,
     "espRoja": false,
     "tormenta": false,
     "clima": {
-      "hora": 7.627640724182129,
+      "hora": 7.935898780822754,
       "tiempo": 2,
       "visible": 2,
       "inten": 1,
-      "cambioT": 9.40847110748291,
+      "cambioT": 0.1607915461063385,
       "proximo": 2,
       "nubes": 1,
       "tipoNubes": 2,
-      "cubierto": 0.41999951004981995,
-      "tapadoSuave": 2.8773348148547484E-9
+      "cubierto": 0.4199996888637543,
+      "tapadoSuave": 2.8432095566799376E-10
     }
   }
 }
