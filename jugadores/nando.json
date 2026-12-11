@@ -3,22 +3,22 @@
   "partidas": [
     {
       "fecha": "2026-12-11 15:54",
-      "minutos": 39,
+      "minutos": 40,
       "desde": 1,
       "nivel": 2,
-      "puntos": 11220,
+      "puntos": 15890,
       "estado": "En curso",
       "retomada": true,
       "dificultad": "Normal",
       "detalle": {
-        "golpes": 378,
-        "recibidos": 330,
-        "asaltosGanados": 10,
-        "asaltosPerdidos": 13,
-        "alAgua": 1,
+        "golpes": 426,
+        "recibidos": 371,
+        "asaltosGanados": 14,
+        "asaltosPerdidos": 15,
+        "alAgua": 2,
         "caidas": 0,
-        "espinacas": 2,
-        "colosos": 0
+        "espinacas": 3,
+        "colosos": 1
       }
     },
     {
@@ -228,23 +228,23 @@
   "estadoJuego": {
     "nivel": 2,
     "vidas": 3,
-    "puntos": 11220,
+    "puntos": 15890,
     "dif": 0,
-    "latas": 2,
-    "coloso": 0,
+    "latas": 0,
+    "coloso": 127.54846954345703,
     "espRoja": false,
     "tormenta": false,
     "clima": {
-      "hora": 17.789169311523438,
-      "tiempo": 1,
-      "visible": 1,
-      "inten": 1,
-      "cambioT": 10.00370979309082,
-      "proximo": 1,
+      "hora": 20.02140235900879,
+      "tiempo": 2,
+      "visible": 2,
+      "inten": 0.2600908577442169,
+      "cambioT": 23.097015380859375,
+      "proximo": 2,
       "nubes": 1,
-      "tipoNubes": 1,
-      "cubierto": 0.6000009775161743,
-      "tapadoSuave": 0.035441529005765915
+      "tipoNubes": 2,
+      "cubierto": 0.2449997365474701,
+      "tapadoSuave": 2.0141055574640632E-4
     }
   }
 }
