@@ -8,7 +8,7 @@
 
 | Fecha | Estado | Puntos | Niveles | Min | Golpes | Al agua | Caídas | Espinacas |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-11 15:34 | En curso (retomada) | 10190 | 1→2 | 8 | 278 | 1 | 0 | 2 |
+| 2026-12-11 15:34 | En curso (retomada) | 10140 | 1→2 | 37 | 281 | 1 | 0 | 2 |
 | 2026-12-10 23:22 | Victoria | 56310 | 1→10 | 11 | 488 | 10 | 0 | 5 |
 | 2026-12-02 21:50 | Sin terminar · Pesadilla | 0 | 1→1 | 6 | 1 | 0 | 0 | 0 |
 | 2026-12-02 21:34 | Victoria | 60190 | 1→10 | 16 | 748 | 10 | 0 | 7 |
