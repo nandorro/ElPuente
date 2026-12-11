@@ -33,6 +33,8 @@ Al empezar una partida nueva se elige la dificultad, y queda anotada en cada par
 | Combo de patada y gancho | +500 |
 | Esquivar un hechizo | +200 |
 | Quedarte hechizado | −300 |
+| Esquivar el remolino de Brutorro | +200 |
+| Que te pille el remolino de Brutorro | −150 |
 | Coger una espinaca roja de la Bruja Blanca | +300 |
 | Ganar una vida tirando a Brutorro por tu lado | +1000 |
 | Un rayo te carga y das el golpe eléctrico | +300 |
