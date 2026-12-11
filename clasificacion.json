@@ -11,12 +11,12 @@
     },
     "david": {
       "nombre": "David",
-      "mejorPuntos": 14450,
-      "mejorNivel": 4,
+      "mejorPuntos": 51670,
+      "mejorNivel": 10,
       "jugadas": 1,
-      "terminadas": 0,
-      "victorias": 0,
-      "puntosTotales": 0
+      "terminadas": 1,
+      "victorias": 1,
+      "puntosTotales": 51670
     }
   }
 }
