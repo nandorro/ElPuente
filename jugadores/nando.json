@@ -7,7 +7,7 @@
       "desde": 1,
       "nivel": 2,
       "puntos": 15890,
-      "estado": "En curso",
+      "estado": "Sin terminar",
       "retomada": true,
       "dificultad": "Normal",
       "detalle": {
@@ -220,7 +220,7 @@
   ],
   "jugadas": 11,
   "ultimoNivel": 2,
-  "puntosTotales": 283930,
+  "puntosTotales": 299820,
   "mejorPuntos": 60190,
   "mejorNivel": 10,
   "terminadas": 5,
