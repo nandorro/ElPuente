@@ -10,13 +10,13 @@
       "puntosTotales": 299820
     },
     "david": {
-      "nombre": "david",
-      "mejorPuntos": 0,
-      "mejorNivel": 0,
-      "jugadas": 2,
+      "nombre": "David",
+      "mejorPuntos": 14450,
+      "mejorNivel": 4,
+      "jugadas": 1,
       "terminadas": 0,
       "victorias": 0,
-      "puntosTotales": 0
+      "puntosTotales": 14450
     }
   }
 }
