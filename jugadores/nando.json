@@ -6,13 +6,13 @@
       "minutos": 8,
       "desde": 1,
       "nivel": 2,
-      "puntos": 10200,
+      "puntos": 10190,
       "estado": "En curso",
       "retomada": true,
       "dificultad": "Normal",
       "detalle": {
-        "golpes": 277,
-        "recibidos": 231,
+        "golpes": 278,
+        "recibidos": 233,
         "asaltosGanados": 9,
         "asaltosPerdidos": 9,
         "alAgua": 1,
@@ -228,23 +228,23 @@
   "estadoJuego": {
     "nivel": 2,
     "vidas": 3,
-    "puntos": 10200,
+    "puntos": 10190,
     "dif": 0,
     "latas": 2,
     "coloso": 0,
     "espRoja": false,
     "tormenta": false,
     "clima": {
-      "hora": 7.537538051605225,
+      "hora": 7.627640724182129,
       "tiempo": 2,
       "visible": 2,
       "inten": 1,
-      "cambioT": 12.11146354675293,
+      "cambioT": 9.40847110748291,
       "proximo": 2,
       "nubes": 1,
       "tipoNubes": 2,
       "cubierto": 0.41999951004981995,
-      "tapadoSuave": 5.6594773312212965E-9
+      "tapadoSuave": 2.8773348148547484E-9
     }
   }
 }
