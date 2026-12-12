@@ -2,51 +2,31 @@
   "nombre": "ando",
   "partidas": [
     {
-      "fecha": "2026-12-12 21:52",
-      "minutos": 3,
+      "fecha": "2026-12-12 22:36",
+      "minutos": 17,
       "desde": 1,
-      "nivel": 1,
-      "puntos": 1160,
-      "estado": "Sin terminar",
-      "retomada": false,
+      "nivel": 10,
+      "puntos": 53390,
+      "estado": "Victoria",
+      "retomada": true,
       "dificultad": "Normal",
       "detalle": {
-        "golpes": 72,
-        "recibidos": 61,
-        "asaltosGanados": 2,
-        "asaltosPerdidos": 2,
-        "alAgua": 0,
+        "golpes": 711,
+        "recibidos": 662,
+        "asaltosGanados": 43,
+        "asaltosPerdidos": 24,
+        "alAgua": 10,
         "caidas": 0,
-        "espinacas": 0,
-        "colosos": 0
+        "espinacas": 7,
+        "colosos": 1
       }
     }
   ],
   "jugadas": 1,
-  "ultimoNivel": 1,
-  "estadoJuego": {
-    "nivel": 1,
-    "vidas": 3,
-    "puntos": 1160,
-    "dif": 0,
-    "latas": 0,
-    "coloso": 0,
-    "espRoja": false,
-    "tormenta": false,
-    "clima": {
-      "hora": 16.738740921020508,
-      "tiempo": 2,
-      "visible": 2,
-      "inten": 1,
-      "cambioT": 6.752662658691406,
-      "proximo": 2,
-      "nubes": 1,
-      "tipoNubes": 2,
-      "cubierto": 0.42000022530555725,
-      "tapadoSuave": 0.08489926904439926
-    }
-  },
-  "puntosTotales": 1160,
-  "mejorPuntos": 1160,
-  "mejorNivel": 1
+  "ultimoNivel": 0,
+  "puntosTotales": 53390,
+  "mejorPuntos": 53390,
+  "mejorNivel": 10,
+  "terminadas": 1,
+  "victorias": 1
 }
