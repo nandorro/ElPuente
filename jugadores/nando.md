@@ -2,13 +2,13 @@
 
 | Partidas jugadas | Terminadas | Victorias | Mejor puntuación | Mejor nivel | Puntos totales | Retomar en nivel |
 |---|---|---|---|---|---|---|
-| 11 | 5 | 5 | 60190 | 10 | 240590 | 10 |
+| 11 | 6 | 6 | 60190 | 10 | 299400 | — |
 
 ## Partidas
 
 | Fecha | Estado | Puntos | Niveles | Min | Golpes | Al agua | Caídas | Espinacas |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-12 01:16 | En curso (retomada) | 46540 | 1→10 | 51 | 887 | 10 | 1 | 10 |
+| 2026-12-12 01:16 | Victoria (retomada) | 58810 | 1→10 | 52 | 950 | 11 | 1 | 11 |
 | 2026-12-10 23:22 | Victoria | 56310 | 1→10 | 11 | 488 | 10 | 0 | 5 |
 | 2026-12-02 21:50 | Sin terminar · Pesadilla | 0 | 1→1 | 6 | 1 | 0 | 0 | 0 |
 | 2026-12-02 21:34 | Victoria | 60190 | 1→10 | 16 | 748 | 10 | 0 | 7 |
