@@ -3,7 +3,7 @@
   "partidas": [
     {
       "fecha": "2026-12-12 21:52",
-      "minutos": 1,
+      "minutos": 3,
       "desde": 1,
       "nivel": 1,
       "puntos": 1160,
@@ -34,16 +34,16 @@
     "espRoja": false,
     "tormenta": false,
     "clima": {
-      "hora": 16.567249298095703,
+      "hora": 16.738740921020508,
       "tiempo": 2,
       "visible": 2,
       "inten": 1,
-      "cambioT": 8.467586517333984,
+      "cambioT": 6.752662658691406,
       "proximo": 2,
       "nubes": 1,
       "tipoNubes": 2,
-      "cubierto": 0.420000284910202,
-      "tapadoSuave": 0.13040927052497864
+      "cubierto": 0.42000022530555725,
+      "tapadoSuave": 0.08489926904439926
     }
   }
 }
