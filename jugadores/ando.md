@@ -8,4 +8,4 @@
 
 | Fecha | Estado | Puntos | Niveles | Min | Golpes | Al agua | Caídas | Espinacas |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-12 21:52 | En curso | 1160 | 1→1 | 1 | 72 | 0 | 0 | 0 |
+| 2026-12-12 21:52 | En curso | 1160 | 1→1 | 3 | 72 | 0 | 0 | 0 |
