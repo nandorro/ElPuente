@@ -20,12 +20,12 @@
     },
     "ando": {
       "nombre": "ando",
-      "mejorPuntos": 1160,
-      "mejorNivel": 1,
+      "mejorPuntos": 53390,
+      "mejorNivel": 10,
       "jugadas": 1,
-      "terminadas": 0,
-      "victorias": 0,
-      "puntosTotales": 1160
+      "terminadas": 1,
+      "victorias": 1,
+      "puntosTotales": 53390
     }
   }
 }
