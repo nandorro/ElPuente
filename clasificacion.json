@@ -17,6 +17,15 @@
       "terminadas": 1,
       "victorias": 1,
       "puntosTotales": 51670
+    },
+    "ando": {
+      "nombre": "ando",
+      "mejorPuntos": 0,
+      "mejorNivel": 0,
+      "jugadas": 1,
+      "terminadas": 0,
+      "victorias": 0,
+      "puntosTotales": 0
     }
   }
 }
