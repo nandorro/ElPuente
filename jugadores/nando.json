@@ -3,19 +3,19 @@
   "partidas": [
     {
       "fecha": "2026-12-24 20:01",
-      "minutos": 11,
+      "minutos": 181,
       "desde": 1,
       "nivel": 6,
-      "puntos": 35940,
+      "puntos": 37070,
       "estado": "En curso",
       "retomada": false,
       "dificultad": "Pesadilla",
       "detalle": {
-        "golpes": 340,
-        "recibidos": 293,
-        "asaltosGanados": 19,
+        "golpes": 347,
+        "recibidos": 297,
+        "asaltosGanados": 20,
         "asaltosPerdidos": 12,
-        "alAgua": 5,
+        "alAgua": 6,
         "caidas": 1,
         "espinacas": 8,
         "colosos": 1
@@ -248,23 +248,23 @@
   "estadoJuego": {
     "nivel": 6,
     "vidas": 2,
-    "puntos": 35940,
+    "puntos": 37070,
     "dif": 2,
     "latas": 0,
-    "coloso": 156.6613006591797,
+    "coloso": 150.5531463623047,
     "espRoja": true,
     "tormenta": false,
     "clima": {
-      "hora": 1.2044912576675415,
+      "hora": 2.061898946762085,
       "tiempo": 1,
       "visible": 1,
       "inten": 1,
-      "cambioT": 11.20511245727539,
+      "cambioT": 2.6310606002807617,
       "proximo": 1,
       "nubes": 1,
       "tipoNubes": 1,
-      "cubierto": 0.6000217795372009,
-      "tapadoSuave": 0.3874911665916443
+      "cubierto": 0.6000009775161743,
+      "tapadoSuave": 0.578908383846283
     }
   }
 }
