@@ -3,22 +3,22 @@
   "partidas": [
     {
       "fecha": "2026-12-25 16:23",
-      "minutos": 5,
+      "minutos": 13,
       "desde": 1,
-      "nivel": 2,
-      "puntos": 9120,
+      "nivel": 8,
+      "puntos": 35010,
       "estado": "En curso",
       "retomada": false,
       "dificultad": "Normal",
       "detalle": {
-        "golpes": 174,
-        "recibidos": 202,
-        "asaltosGanados": 5,
-        "asaltosPerdidos": 6,
-        "alAgua": 1,
+        "golpes": 481,
+        "recibidos": 450,
+        "asaltosGanados": 21,
+        "asaltosPerdidos": 13,
+        "alAgua": 7,
         "caidas": 0,
-        "espinacas": 1,
-        "colosos": 0
+        "espinacas": 5,
+        "colosos": 1
       }
     },
     {
@@ -43,30 +43,30 @@
     }
   ],
   "jugadas": 2,
-  "ultimoNivel": 2,
+  "ultimoNivel": 8,
   "puntosTotales": 9340,
   "mejorPuntos": 9340,
   "mejorNivel": 2,
   "estadoJuego": {
-    "nivel": 2,
+    "nivel": 8,
     "vidas": 3,
-    "puntos": 9120,
+    "puntos": 35010,
     "dif": 0,
-    "latas": 1,
-    "coloso": 0,
-    "espRoja": false,
+    "latas": 0,
+    "coloso": 164.376220703125,
+    "espRoja": true,
     "tormenta": false,
     "clima": {
-      "hora": 5.0046186447143555,
-      "tiempo": 1,
-      "visible": 1,
-      "inten": 0.06001927703619003,
-      "cambioT": 38.92128372192383,
-      "proximo": 1,
+      "hora": 5.926350116729736,
+      "tiempo": 2,
+      "visible": 2,
+      "inten": 1,
+      "cambioT": 22.37864112854004,
+      "proximo": 2,
       "nubes": 1,
-      "tipoNubes": 1,
-      "cubierto": 0.3499997556209564,
-      "tapadoSuave": 5.7285683396912646E-6
+      "tipoNubes": 2,
+      "cubierto": 0.41625910997390747,
+      "tapadoSuave": 4.184755380265415E-5
     }
   }
 }
