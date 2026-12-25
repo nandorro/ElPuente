@@ -2,6 +2,26 @@
   "nombre": "elbaby",
   "partidas": [
     {
+      "fecha": "2026-12-25 16:23",
+      "minutos": 0,
+      "desde": 1,
+      "nivel": 1,
+      "puntos": 10,
+      "estado": "En curso",
+      "retomada": false,
+      "dificultad": "Normal",
+      "detalle": {
+        "golpes": 10,
+        "recibidos": 10,
+        "asaltosGanados": 0,
+        "asaltosPerdidos": 0,
+        "alAgua": 0,
+        "caidas": 0,
+        "espinacas": 0,
+        "colosos": 0
+      }
+    },
+    {
       "fecha": "2026-12-25 03:04",
       "minutos": 54,
       "desde": 1,
@@ -22,31 +42,31 @@
       }
     }
   ],
-  "jugadas": 1,
-  "ultimoNivel": 2,
+  "jugadas": 2,
+  "ultimoNivel": 1,
+  "puntosTotales": 9340,
+  "mejorPuntos": 9340,
+  "mejorNivel": 2,
   "estadoJuego": {
-    "nivel": 2,
+    "nivel": 1,
     "vidas": 3,
-    "puntos": 9340,
-    "dif": 2,
-    "latas": 2,
+    "puntos": 10,
+    "dif": 0,
+    "latas": 0,
     "coloso": 0,
     "espRoja": false,
     "tormenta": false,
     "clima": {
-      "hora": 3.0603203773498535,
+      "hora": 10.364630699157715,
       "tiempo": 0,
-      "visible": 1,
+      "visible": 0,
       "inten": 0,
-      "cambioT": 8.805220603942871,
-      "proximo": 1,
-      "nubes": 0.7731593251228333,
+      "cambioT": 16.35387420654297,
+      "proximo": 0,
+      "nubes": 0,
       "tipoNubes": 1,
-      "cubierto": 0.30039870738983154,
-      "tapadoSuave": 8.774645540601898E-15
+      "cubierto": 0,
+      "tapadoSuave": 0
     }
-  },
-  "puntosTotales": 9340,
-  "mejorPuntos": 9340,
-  "mejorNivel": 2
+  }
 }
