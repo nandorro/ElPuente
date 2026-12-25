@@ -7,7 +7,7 @@
       "desde": 1,
       "nivel": 2,
       "puntos": 9340,
-      "estado": "En curso",
+      "estado": "Sin terminar",
       "retomada": false,
       "dificultad": "Pesadilla",
       "detalle": {
@@ -45,5 +45,8 @@
       "cubierto": 0.30039870738983154,
       "tapadoSuave": 8.774645540601898E-15
     }
-  }
+  },
+  "puntosTotales": 9340,
+  "mejorPuntos": 9340,
+  "mejorNivel": 2
 }
