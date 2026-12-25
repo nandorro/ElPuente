@@ -26,6 +26,15 @@
       "terminadas": 1,
       "victorias": 1,
       "puntosTotales": 53390
+    },
+    "elbaby": {
+      "nombre": "elbaby",
+      "mejorPuntos": 9340,
+      "mejorNivel": 2,
+      "jugadas": 1,
+      "terminadas": 0,
+      "victorias": 0,
+      "puntosTotales": 9340
     }
   }
 }
