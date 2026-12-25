@@ -1,0 +1,49 @@
+{
+  "nombre": "elbaby",
+  "partidas": [
+    {
+      "fecha": "2026-12-25 03:04",
+      "minutos": 54,
+      "desde": 1,
+      "nivel": 2,
+      "puntos": 9340,
+      "estado": "En curso",
+      "retomada": false,
+      "dificultad": "Pesadilla",
+      "detalle": {
+        "golpes": 134,
+        "recibidos": 136,
+        "asaltosGanados": 0,
+        "asaltosPerdidos": 10,
+        "alAgua": 1,
+        "caidas": 0,
+        "espinacas": 2,
+        "colosos": 0
+      }
+    }
+  ],
+  "jugadas": 1,
+  "ultimoNivel": 2,
+  "estadoJuego": {
+    "nivel": 2,
+    "vidas": 3,
+    "puntos": 9340,
+    "dif": 2,
+    "latas": 2,
+    "coloso": 0,
+    "espRoja": false,
+    "tormenta": false,
+    "clima": {
+      "hora": 3.0603203773498535,
+      "tiempo": 0,
+      "visible": 1,
+      "inten": 0,
+      "cambioT": 8.805220603942871,
+      "proximo": 1,
+      "nubes": 0.7731593251228333,
+      "tipoNubes": 1,
+      "cubierto": 0.30039870738983154,
+      "tapadoSuave": 8.774645540601898E-15
+    }
+  }
+}
